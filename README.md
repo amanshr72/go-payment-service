@@ -120,10 +120,7 @@ GET /transaction/stats
 
 - Transactions are initially marked as `processing`
 - Payment processing happens asynchronously using Goroutines
-- Simulated processing delay: 2–5 seconds
-- Randomized outcome:
-  - 80% → success
-  - 20% → failed
+- Simulated processing
 
 ---
 
